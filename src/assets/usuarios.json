@@ -1,0 +1,44 @@
+{
+  "usuarios": [
+    {
+      "id": "06aa",
+      "nombre": "Priscila",
+      "profesion": "Odontologa",
+      "fechaNacimiento": "2001-01-03",
+      "email": "pris@gmail.com",
+      "password": "170124"
+    },
+    {
+      "id": "9a1c",
+      "nombre": "Paola",
+      "profesion": "Desarrollador",
+      "fechaNacimiento": "2000-01-11",
+      "email": "kp@gmail.com",
+      "password": "110120"
+    },
+    {
+      "id": "7d5f",
+      "nombre": "Paul ",
+      "profesion": "Medico",
+      "fechaNacimiento": "2024-05-13",
+      "email": "paul@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "6237",
+      "nombre": "Darwin",
+      "profesion": "Abogada",
+      "fechaNacimiento": "1995-11-17",
+      "email": "darlin@gmail.com",
+      "password": "147852"
+    },
+    {
+      "id": "13ff",
+      "nombre": "Brigith",
+      "profesion": "Teacher",
+      "fechaNacimiento": "1998-06-10",
+      "email": "bri@gmail.com",
+      "password": "123456"
+    }
+  ]
+}

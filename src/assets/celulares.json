@@ -1,0 +1,56 @@
+[
+    {
+        "id": "1",
+        "modelo": "Galaxy S23",
+        "imagen": "https://i.postimg.cc/J4M55fST/download.jpg",
+        "marca": "Samsung",
+        "precio": 799,
+        "descripcion": "Último modelo Galaxy con cámara avanzada y pantalla AMOLED.",
+        "stock": 25
+    },
+    {
+        "id": "2",
+        "modelo": "iPhone 14",
+        "imagen": "https://i.postimg.cc/qMWMTr0w/blade-v60.webp",
+        "marca": "Apple",
+        "precio": 899,
+        "descripcion": "El iPhone 14 ofrece rendimiento y diseño premium con iOS.",
+        "stock": 15
+    },
+    {
+        "id": "3",
+        "modelo": "Redmi Note 12",
+        "imagen": "https://i.postimg.cc/ZnCZG7MX/Thumbnail-POCO-M4-PRO-5-G-Mesa-de-trabajo-1.png",
+        "marca": "Xiaomi",
+        "precio": 249,
+        "descripcion": "Smartphone económico con buen rendimiento y cámara múltiple.",
+        "stock": 40
+    },
+    {
+        "id": "4",
+        "modelo": "Moto G84",
+        "imagen": "https://i.postimg.cc/6QYkBVnK/motorola-g24power-pdp-camera-intro-m.webp",
+        "marca": "Motorola",
+        "precio": 299,
+        "descripcion": "Teléfono con buena batería y experiencia Android pura.",
+        "stock": 30
+    },
+    {
+        "id": "5",
+        "modelo": "Pixel 8",
+        "imagen": "https://i.postimg.cc/kXPq1cyY/71-Sfo-Zu9a3-L.jpg",
+        "marca": "Google",
+        "precio": 699,
+        "descripcion": "El Pixel 8 destaca por su cámara y actualizaciones directas de Google.",
+        "stock": 20
+    },
+    {
+        "id": "6",
+        "modelo": "OnePlus 11",
+        "imagen": "https://i.postimg.cc/jjw1rVxH/711-F6-T6ay-SL.jpg",
+        "marca": "OnePlus",
+        "precio": 649,
+        "descripcion": "Alta velocidad y carga rápida en un diseño elegante.",
+        "stock": 18
+    }
+]

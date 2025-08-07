@@ -1,0 +1,17 @@
+<div *ngIf="pro.length === 0" class="mensaje-vacio">
+  <p>No hay productos para mostrar.</p>
+</div>
+
+<div *ngIf="pro.length > 0" class="contenedor-productos">
+  <h2>Catálogo de Teléfonos</h2>
+  <div class="grid-productos">
+    <div class="tarjeta-producto" *ngFor="let producto of pro">
+      <img [src]="producto.imagen" alt="{{ producto.marca }} {{ producto.modelo }}" />
+      <h3>{{ producto.marca }} {{ producto.modelo }}</h3>
+      <p class="precio">$ {{ producto.precio }}</p>
+      <p class="descripcion">{{ producto.descripcion }}</p>
+      <p class="stock">Stock disponible: {{ producto.stock }}</p>
+      <button (click)="agregarAlCarrito(producto)">Agregar al carrito</button>
+    </div>
+  </div>
+</div>

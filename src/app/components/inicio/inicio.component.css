@@ -1,0 +1,132 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+ }
+
+ .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+ }
+
+ .hero {
+     text-align: center;
+     padding: 4rem 2rem;
+     background: linear-gradient(135deg, #4f9df7, #a3d4fd);
+     color: white;
+ }
+
+ .hero h1 {
+     font-size: 3rem;
+     margin-bottom: 1rem;
+ }
+
+ .hero p {
+     font-size: 1.2rem;
+     max-width: 700px;
+     margin: auto;
+     margin-bottom: 2rem;
+ }
+
+ .btn {
+     display: inline-block;
+     padding: 1rem 2rem;
+     background-color: #2563eb;
+     color: white;
+     border: none;
+     border-radius: 8px;
+     text-decoration: none;
+     font-weight: bold;
+     transition: background 0.3s;
+ }
+
+ .btn:hover {
+     background-color: #1d4ed8;
+ }
+
+ .features {
+     background-color: #ffffff;
+     padding: 3rem 2rem;
+     text-align: center;
+ }
+
+ .features h2 {
+     font-size: 2rem;
+     margin-bottom: 2rem;
+     color: #4f9df7;
+ }
+
+ .features-list {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 2rem;
+ }
+
+ .feature {
+     flex: 1 1 250px;
+     background-color: #f9fafb;
+     padding: 1.5rem;
+     border-radius: 10px;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+ }
+
+ .catalog {
+     padding: 3rem 2rem;
+ }
+
+ .catalog h2 {
+     text-align: center;
+     font-size: 2rem;
+     margin-bottom: 2rem;
+     color: #4f9df7;
+ }
+
+ .products {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 1.5rem;
+     justify-content: center;
+ }
+
+ .product-card {
+     background-color: #fff;
+     border-radius: 10px;
+     padding: 1rem;
+     width: 250px;
+     text-align: center;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+ }
+
+ .product-card h3 {
+     color: #333;
+     margin-bottom: 0.5rem;
+ }
+
+ .product-card p {
+     color: #555;
+ }
+
+ .cta {
+     background-color: #4f9df7;
+     text-align: center;
+     padding: 3rem 2rem;
+     color: white;
+ }
+
+ .cta h2 {
+     font-size: 2rem;
+     margin-bottom: 1rem;
+ }
+
+ .cta p {
+     margin-bottom: 2rem;
+ }
